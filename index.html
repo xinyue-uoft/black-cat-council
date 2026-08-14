@@ -264,6 +264,46 @@
     .correspondence::after { content: "↗"; }
     .correspondence:hover, .correspondence:focus-visible { gap: 20px; border-color: var(--gold-bright); outline: none; }
 
+    .project-record {
+      width: min(260px, 100%);
+      margin-top: 34px;
+      padding-top: 18px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 7px 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      text-align: left;
+      text-decoration: none;
+      transition: color .25s, padding-left .25s;
+    }
+
+    .project-record span {
+      grid-column: 1 / -1;
+      font-family: var(--mono);
+      font-size: 8px;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+
+    .project-record strong {
+      color: var(--ink);
+      font-family: var(--serif);
+      font-size: 20px;
+      font-weight: 500;
+    }
+
+    .project-record b {
+      align-self: center;
+      color: var(--gold-bright);
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 400;
+    }
+
+    .project-record:hover,
+    .project-record:focus-visible { color: var(--ink); padding-left: 7px; outline: none; }
+
     footer {
       min-height: 76px;
       display: flex;
@@ -332,6 +372,11 @@
           <span id="status-copy">理事会正在静默议事。门外留有一盏灯。</span>
         </div>
         <a class="correspondence" href="mailto:council@onirika.cc?subject=%E8%87%B4%E9%BB%91%E7%8C%AB%E7%90%86%E4%BA%8B%E4%BC%9A">council@onirika.cc</a>
+        <a class="project-record" href="projects/onirika/">
+          <span>Public project · Record 01</span>
+          <strong>Onirika</strong><b aria-hidden="true">→</b>
+          <span>Remote SSH · MCP bridge</span>
+        </a>
       </aside>
     </main>
 
