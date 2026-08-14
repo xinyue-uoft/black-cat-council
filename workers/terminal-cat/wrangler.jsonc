@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "onirika-terminal-cat",
+  "main": "src/index.js",
+  "compatibility_date": "2026-08-14",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "cat.onirika.cc",
+      "custom_domain": true
+    }
+  ]
+}

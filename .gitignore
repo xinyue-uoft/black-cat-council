@@ -1,0 +1,4 @@
+workers/terminal-cat/node_modules/
+workers/terminal-cat/.wrangler/
+.dev.vars
+.env
